@@ -1,6 +1,6 @@
 export const aboutParagraphs = [
   'Full stack developer with a B.S. in Computational Artificial Intelligence from RIT and a track record of shipping production software independently. Built and launched three SaaS products from scratch: LockedIn, InfoDiet, and CodeDuel. All with real users, Stripe billing, JWT authentication, and MongoDB Atlas backends. CodeDuel integrates the Anthropic Claude API to compete against developers on real coding problems in real time.',
-  'Currently a Junior Developer and Microsoft 365 Systems Specialist at Constellation Software Engineering, maintaining backend services and deploying containerized applications with Kubernetes. Previously built AI data tooling at Civic Tech DC and automation software at Honeywell. Fluent in JavaScript, TypeScript, Python, Go, C++, Java, C#, and C — building across React, Node.js, Next.js, Django, PostgreSQL, AWS, and Azure.',
+  'Currently a Junior Developer and Microsoft 365 Systems Specialist at Constellation Software Engineering, maintaining backend services and deploying containerized applications with Kubernetes. Previously built AI data tooling at Civic Tech DC and automation software at Honeywell. Fluent in JavaScript, TypeScript, Python, Go, C++, Java, and C# — building across React, Node.js, Next.js, Django, PostgreSQL, AWS, and Azure.',
 ]
 
 export const contactLinks = [
@@ -21,7 +21,7 @@ export const levelDefs = [
 export const skillGroups = [
   {
     name: 'Languages',
-    items: 'JavaScript (ES6+), TypeScript, Python, Go, C++, Java, C#, C',
+    items: 'Java, C#, C++, Python, TypeScript, JavaScript, Go',
     level: 5,
   },
   {
@@ -41,7 +41,7 @@ export const skillGroups = [
   },
   {
     name: 'Tools & DevOps',
-    items: 'Docker, GitHub Actions, CI/CD, Git, Redis, PostgreSQL, Kubernetes, Vercel',
+    items: 'Docker, GitHub Actions, CI/CD, Git, Redis, SQL, PostgreSQL, Kubernetes, Vercel',
     level: 4,
   },
 ]
@@ -70,8 +70,8 @@ export const experience = [
     location: 'Bethesda, MD',
     tech: ['Python', 'Go', 'JavaScript', 'PostgreSQL', 'Azure', 'Kubernetes'],
     bullets: [
-      'Maintained backend services for a client-facing web application, including fixing bugs, updating features and monitoring how it runs.',
-      'Deployed a containerized application to a UNIX environment using Kubernetes.',
+      'Maintained and monitored a highly available production backend service, fixing bugs and shipping feature updates.',
+      'Built and deployed a containerized application to a UNIX environment using Kubernetes.',
       'Supported Microsoft 365 systems and resolved technical issues for headquarters staff.',
     ],
   },
@@ -82,9 +82,9 @@ export const experience = [
     location: 'Remote',
     tech: ['React', 'Node.js', 'Hugging Face Hub', 'Python', 'Git'],
     bullets: [
-      'Architected and implemented a data ingestion feature using the Hugging Face Hub API, enabling seamless import of large-scale datasets for AI model training.',
-      'Collaborated on AI-driven features, streamlining the pipeline between raw data sources and model integration to improve tool accuracy.',
-      'Refined UI/UX components to support complex data visualization, enhancing utility for end-users.',
+      'Architected and implemented a data ingestion feature utilizing the Hugging Face Hub API, enabling the seamless import of large-scale datasets for AI model training and refinement.',
+      'Collaborated on the development of AI-driven features, streamlining the pipeline between raw data sources and model integration to improve tool accuracy.',
+      'Participated in code reviews and sprint ceremonies within an Agile/Scrum team.',
     ],
   },
   {
