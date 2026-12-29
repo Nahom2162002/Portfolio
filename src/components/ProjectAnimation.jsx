@@ -85,7 +85,21 @@ function VibecheckAnimation() {
   )
 }
 
+function RepoHelperAnimation() {
+  return (
+    <div className="repohelper-tree">
+      <span className="rh-row rh-row-1" />
+      <span className="rh-row rh-row-2" />
+      <span className="rh-row rh-row-3" />
+      <span className="rh-row rh-row-4" />
+      <span className="rh-cursor" />
+      <span className="pixel-font rh-cite">L42</span>
+    </div>
+  )
+}
+
 const ANIMATIONS = {
+  repohelper: RepoHelperAnimation,
   infodiet: InfoDietAnimation,
   lockedin: LockedInAnimation,
   safehaven: SafeHavenAnimation,

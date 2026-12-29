@@ -135,6 +135,14 @@ export const hirePastWork = [
 
 export const projects = [
   {
+    name: 'REPO-HELPER',
+    icon: 'R',
+    link: 'https://github.com/Nahom2162002/repo-helper',
+    desc: 'A CLI agent that answers questions about any codebase with exact file:line citations, built on a hand-written Claude tool-use loop with sandboxed list, read, and search tools plus LangChain + ChromaDB semantic search over 10k+ code chunks. A line-level eval harness caught a reported 100% accuracy that was really 85% — fixing file reads and adding prompt caching took it to 100% while cutting cost per question ~80%. The same tools ship as an MCP server for Claude Desktop and Claude Code.',
+    tags: ['Python', 'Claude API', 'LangChain', 'ChromaDB', 'MCP', 'pytest'],
+    animation: 'repohelper',
+  },
+  {
     name: 'SENTINEL',
     icon: 'S',
     link: 'https://sentinel-orpin-tau.vercel.app/',
