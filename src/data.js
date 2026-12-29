@@ -126,6 +126,7 @@ export const hireServices = [
 ]
 
 export const hirePastWork = [
+  { name: 'REPO-HELPER', link: 'https://github.com/Nahom2162002/repo-helper' },
   { name: 'SENTINEL', link: 'https://sentinel-orpin-tau.vercel.app/' },
   { name: 'VIBECHECK', link: 'https://vibecheck-web-pi.vercel.app/' },
   { name: 'LOCKEDIN', link: 'https://deeplockin.com' },
